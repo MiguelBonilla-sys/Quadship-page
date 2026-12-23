@@ -1,5 +1,7 @@
 # QuadShip launch website
 
+Project page: [QuadShip on mangel14.dev](https://mangel14.dev/en/projects/quadship)
+
 An independent, static Astro landing page for QuadShip’s upcoming launch. The page introduces the product to technical and nontechnical visitors and credits Miguel Ángel Bonilla Torres as full-system development lead.
 
 ## Run locally
